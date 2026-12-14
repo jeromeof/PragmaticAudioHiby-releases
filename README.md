@@ -4,6 +4,8 @@ Downloads and installation instructions for **Pragmatic Audio** on small Linux m
 
 **Download:** [the latest release](https://github.com/jeromeof/PragmaticAudioHiby-releases/releases) has `r1.upt` for the HiBy R1 and `ap80max.upt` for the Hidizs AP80 Pro Max. Download the file for your player only. Watch this repository (Watch > Custom > Releases) to be told about new versions.
 
+**Guide:** [Pragmatic Audio firmware on Informed Listening](https://www.informedlistening.com/articles/pragmatic-audio-firmware/), with screenshots of every part of the player.
+
 ## Players
 
 | Player | Screen | DAC | Status |
